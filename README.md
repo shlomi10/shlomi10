@@ -8,19 +8,17 @@
 
 ### 🚀 AI & Backend Engineer | Python, FastAPI, AWS | APIs, cloud services, and local AI agents  
 
-Backend & Automation Engineer focused on building reliable backend systems, scalable test automation infrastructure, and CI/CD-ready quality solutions.
+I build backend services, REST APIs, cloud systems, and AI agents.
 
 I work across **backend development**, **REST API design and validation**, **UI/API automation**, and **cloud-based environments**, with hands-on experience in Python, Java, FastAPI, Spring Boot, Playwright, Pytest, Selenium, Docker, Kubernetes, AWS, and GitHub Actions.
 
 ## 🚀 What I Do
 
-- Build backend services and REST API-based systems
-- Develop scalable automation frameworks from scratch
-- Automate Web, Mobile, and API testing flows
-- Design clean Page Object Model and API client architectures
-- Validate backend services, databases, and cloud-based systems
-- Integrate backend and automation workflows into CI/CD pipelines
-- Improve reliability through logging, reporting, monitoring, and debugging 
+- Build backend services and REST APIs
+- Design data flows with SQL, Redis, and messaging queues
+- Deploy services with Docker, Kubernetes, and AWS
+- Build AI agents with LLMs, RAG, and local models
+- Add CI/CD, logging, and production checks around the services I ship
 
 ## 💻 Tech Stack & Tools
 
@@ -36,24 +34,14 @@ AWS, Docker, Docker Hub, Kubernetes, GitHub Actions, Jenkins, CircleCI
 ### Databases & Messaging
 PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Kafka, Cassandra
 
-### Tools
-PyCharm, IntelliJ, cursor, VS Code, Android Studio, Xcode, Jira, Trello, Confluence
-
-#### 🧪 QA & Performance
-- Manual testing, Load testing, API validation, Automation with OOP principles
-
-#### 💻 Platforms & Tools
-- Android Studio, Xcode, VS Code, Pycharm, IntelliJ, Jira, Trello, Confluence
-
 ## 📌 Current Focus
 
-- Backend engineering with Python and Java
-- API design, validation, and automation
+- Backend engineering with Python
+- API design and cloud deployment
+- AI agents in production
 - Test automation architecture
 - Playwright + Pytest frameworks
 - CI/CD automation workflows
-- AI-assisted development and testing
-
 
 ---
 
