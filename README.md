@@ -6,7 +6,7 @@
 ![GitHub](https://github.com/shlomi10/shlomi10/blob/master/backend.png)
 ## 👋 Hey, I'm Shlomi!  
 
-### 🚀 Software Developer | Automation Engineer | Quality Enthusiast | Bug Hunter  
+### 🚀 AI & Backend Engineer | Python, FastAPI, AWS | APIs, cloud services, and local AI agents  
 
 Backend & Automation Engineer focused on building reliable backend systems, scalable test automation infrastructure, and CI/CD-ready quality solutions.
 
