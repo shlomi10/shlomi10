@@ -10,7 +10,7 @@
 
 I build backend services, REST APIs, cloud systems, and AI agents.
 
-I work across **backend development**, **REST API design and validation**, **UI/API automation**, and **cloud-based environments**, with hands-on experience in Python, Java, FastAPI, Spring Boot, Playwright, Pytest, Selenium, Docker, Kubernetes, AWS, and GitHub Actions.
+I work across **backend development**, **REST API design and validation**, and **cloud-based environments**, with hands-on experience in Python, Java, FastAPI, Spring Boot, Playwright, Pytest, Selenium, Docker, Kubernetes, AWS, and GitHub Actions.
 
 ## 🚀 What I Do
 
@@ -39,9 +39,6 @@ PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Kafka, Cassandra
 - Backend engineering with Python
 - API design and cloud deployment
 - AI agents in production
-- Test automation architecture
-- Playwright + Pytest frameworks
-- CI/CD automation workflows
 
 ---
 
